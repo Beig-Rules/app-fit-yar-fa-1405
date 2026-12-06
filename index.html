@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فیت‌یار | اپ ورزش و تغذیه هوشمند</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --text: #f5f5f5;
+      --accent: #00c853;
+      --card: #1a1a1a;
+      --border: #2a2a2a;
+    }
+    body.light {
+      --bg: #ffffff;
+      --text: #111111;
+      --accent: #00a844;
+      --card: #f8f8f8;
+      --border: #e0e0e0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Vazirmatn', Tahoma, sans-serif; background: var(--bg); color: var(--text); line-height: 1.8; transition: background 0.3s; }
+    header { padding: 1.5rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); }
+    .logo { font-size: 1.5rem; font-weight: 700; color: var(--accent); }
+    nav a { color: var(--text); text-decoration: none; margin-right: 1.5rem; }
+    .hero { text-align: center; padding: 6rem 2rem 4rem; max-width: 800px; margin: 0 auto; }
+    .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.25rem; margin-bottom: 2rem; opacity: 0.85; }
+    .btn { display: inline-block; background: var(--accent); color: #000; padding: 0.9rem 2.2rem; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 0.5rem; transition: transform 0.2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; padding: 4rem 2rem; max-width: 1100px; margin: 0 auto; }
+    .card { background: var(--card); padding: 2rem; border-radius: 12px; border: 1px solid var(--border); }
+    .card h3 { color: var(--accent); margin-bottom: 0.8rem; }
+    footer { text-align: center; padding: 3rem 1rem; border-top: 1px solid var(--border); opacity: 0.7; }
+    .toggle { background: none; border: 1px solid var(--border); color: var(--text); padding: 0.4rem 0.8rem; border-radius: 6px; cursor: pointer; }
+    @media (max-width: 600px) { .hero h1 { font-size: 2.2rem; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">فیت‌یار</div>
+    <div>
+      <button class="toggle" onclick="document.body.classList.toggle('light')">تغییر تم</button>
+    </div>
+  </header>
+  <section class="hero">
+    <h1>ورزش هوشمند، نتیجه واقعی</h1>
+    <p>برنامه تمرین شخصی‌سازی‌شده، ردیابی تغذیه و پیشرفت با هوش مصنوعی. مناسب برای زندگی پرمشغله ایرانی.</p>
+    <a href="#download" class="btn">دانلود اپلیکیشن</a>
+    <a href="#download" class="btn" style="background:transparent;color:var(--accent);border:1px solid var(--accent);">دانلود گوگل پلی</a>
+  </section>
+  <section class="features">
+    <div class="card">
+      <h3>برنامه شخصی</h3>
+      <p>بر اساس سن، وزن، هدف و سطح فعالیت برنامه تمرین و غذا ساخته می‌شود.</p>
+    </div>
+    <div class="card">
+      <h3>ردیابی پیشرفت</h3>
+      <p>نمودار وزن، عضله و عادت های روزانه با نمودارهای ساده و قابل فهم.</p>
+    </div>
+    <div class="card">
+      <h3>جامعه فارسی</h3>
+      <p>چالش‌های گروهی، مربی فارسی‌زبان و پشتیبانی کامل از ایران.</p>
+    </div>
+  </section>
+  <footer>
+    © 1405 فیت‌یار | ساخته شده با کیفیت برای گیت‌هاب پیجز
+  </footer>
+</body>
+</html>
